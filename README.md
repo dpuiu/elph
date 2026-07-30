@@ -1,6 +1,6 @@
-// Copyright (c) 2005 Center for Bioinformatics and Computational Biology, University of Maryland
+# Motif finder program ELPH (Estimated Locations of Pattern Hits)
 
-Motif finder program ELPH (Estimated Locations of Pattern Hits)
+Copyright (c) 2005 Center for Bioinformatics and Computational Biology, University of Maryland
 
 ELPH is a general-purpose Gibbs sampler for finding motifs in a 
 set of DNA or protein sequences.  The program takes as input a set 
@@ -9,6 +9,8 @@ and searches through them for the most common motif, assuming that
 each sequence contains one copy of the motif. We have used ELPH 
 to find patterns such as ribosome binding sites (RBSs) and exon 
 splicing enhancers (ESEs).  
+
+## Quick Start
 
 There are two ways to run the program:
 1. Input is a file in multi FASTA format containing the sequences:
@@ -113,3 +115,6 @@ There are two ways to run the program:
 
 
 
+## Additional Documentation
+
+See the repository's [Wiki](https://github.com/salzberg-lab/elph/wiki) for additional documentation.
